@@ -16,10 +16,10 @@ def is_enabled(value, default):
 
 
 # ─── Bot Info ───────────────────────────────────────────
-SESSION = environ.get('SESSION', 'Tele_Filter')
-API_ID = int(environ.get('API_ID', ''))
-API_HASH = environ.get('API_HASH', '')
-BOT_TOKEN = environ.get('BOT_TOKEN', "")
+SESSION = environ.get('SESSION', 'Movie-bot')
+API_ID = int(environ.get('API_ID', '16101067'))
+API_HASH = environ.get('API_HASH', 'aeee424293b196381d0cc48cc097daf9')
+BOT_TOKEN = environ.get('BOT_TOKEN', "8302671703:AAHufOHp7wIfxVhA_-sOSplS2FxfgKb6okw")
 
 
 # ─── Bot Settings ───────────────────────────────────────
@@ -50,17 +50,17 @@ auth_grp = environ.get('AUTH_GROUP')
 AUTH_CHANNEL = int(auth_channel) if auth_channel and id_pattern.search(auth_channel) else None
 AUTH_GROUPS = [int(ch) for ch in auth_grp.split()] if auth_grp else None
 
-support_chat_id = environ.get('SUPPORT_CHAT_ID', '-1002317832654')
-reqst_channel = environ.get('REQST_CHANNEL_ID', '-1002505094282')
+support_chat_id = environ.get('SUPPORT_CHAT_ID', '-2605357231')
+reqst_channel = environ.get('REQST_CHANNEL_ID', '-1899231106')
 REQST_CHANNEL = int(reqst_channel) if reqst_channel and id_pattern.search(reqst_channel) else None
 SUPPORT_CHAT_ID = int(support_chat_id) if support_chat_id and id_pattern.search(support_chat_id) else None
 NO_RESULTS_MSG = bool(environ.get("NO_RESULTS_MSG", False))
 
 
 # ─── MongoDB ─────────────────────────────────────────────
-DATABASE_URI = environ.get('DATABASE_URI', "")
+DATABASE_URI = environ.get('DATABASE_URI', "mongodb+srv://prameshshanilka2003:hmd7Ve4wPPpxLHpT@cluster0.0wbwkhj.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")
 DATABASE_NAME = environ.get('DATABASE_NAME', "Cluster0")
-COLLECTION_NAME = environ.get('COLLECTION_NAME', 'Telefilter')
+COLLECTION_NAME = environ.get('COLLECTION_NAME', 'moviebot)
 
 
 # ─── Shortlink & Other Settings ─────────────────────────
@@ -74,18 +74,18 @@ MAX_B_TN = environ.get("MAX_B_TN", "10")
 MAX_BTN = is_enabled(environ.get('MAX_BTN', "True"), True)
 PORT = environ.get("PORT", "8080")
 
-GRP_LNK = environ.get('GRP_LNK', 'https://t.me/ur_movie_group')
-SPRT_CHNL = environ.get('SPRT_CHNL', 'https://t.me/kissuxbots')
-CHNL_LNK = environ.get('CHNL_LNK', 'https://t.me/kissuxbots')
-TUTORIAL = environ.get('TUTORIAL', 'https://t.me/bot_making_tips')
+GRP_LNK = environ.get('GRP_LNK', 'https://t.me/Big_Mouse_Inc_chat')
+SPRT_CHNL = environ.get('SPRT_CHNL', 'https://t.me/MovieFinder_Channel')
+CHNL_LNK = environ.get('CHNL_LNK', 'https://t.me/MovieFinder_Channel')
+TUTORIAL = environ.get('TUTORIAL', 'https://t.me/MovieFinder_Channel')
 IS_TUTORIAL = bool(environ.get('IS_TUTORIAL', False))
-HOW_TO_VERIFY = environ.get('HOW_TO_VERIFY', 'https://t.me/kissuxbots')
-MSG_ALRT = environ.get('MSG_ALRT', 'ᴍᴀɪɴᴛᴀɪɴᴇᴅ ʙʏ : 𓆩•𝐊𝐢𝐬𝐬𝐮💞•𓆪')
+HOW_TO_VERIFY = environ.get('HOW_TO_VERIFY', 'https://t.me/MovieFinder_Channel')
+MSG_ALRT = environ.get('MSG_ALRT', 'Mᴏᴠɪᴇ Fɪɴᴅᴇʀ : Mᴏᴠɪᴇ Fɪɴᴅᴇʀ')
 
 
 # ─── Display Configurations ─────────────────────────────
-LOG_CHANNEL = int(environ.get('LOG_CHANNEL', ""))
-SUPPORT_CHAT = environ.get('SUPPORT_CHAT', 'kissuhelp')
+LOG_CHANNEL = int(environ.get('LOG_CHANNEL', "https://t.me/Mouse_Log"))
+SUPPORT_CHAT = environ.get('SUPPORT_CHAT', 'Big_Mouse_Inc_chat')
 
 P_TTI_SHOW_OFF = is_enabled(environ.get('P_TTI_SHOW_OFF', "True"), True)
 IMDB = is_enabled(environ.get('IMDB', "True"), False)
